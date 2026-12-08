@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en-us">
+    <head>
+        <title>Johnny's Tech Shop - Laptops</title>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="This is the page where we sell our laptops.">
+        <meta name="keywords" content="laptop, Macbook, HP, Air, SSD">
+        <meta name="author" content="John Breden">
+        <meta name="copyright" content="John Breden">
+        <meta name="robots" content="follow">
+        <link href="CSS/store.css" rel="stylesheet">
+        <link rel="icon" href="images/JT.png" type="image/png" sizes="16x16">
+        <script src="https://kit.fontawesome.com/2f3ab47dd2.js" crossorigin="anonymous"></script>
+    </head>
+    <body>
+        
+        <div id="wrap">
+            <header>
+                <h1>Laptops</h1>
+            </header>
+            <nav>
+                <ul id="breadcrumb">
+                    <li><a href="index.html">Home</a></li>
+                    <li><i class="fas fa-gamepad"></i><a href="games.html">Gaming Consoles</a></li>
+                    <li><i class="fas fa-desktop"></i><a href="desktop.html">Desktop Computers</a></li>
+                    <li><i class="fas fa-laptop"></i>Laptops</li>
+                    <li><i class="fas fa-keyboard"></i><a href="accessory.html">Accessories</a></li>
+                    <li><a href="feedback.html">Feedback</a></li>
+                </ul>
+            </nav>
+
+            <main>
+                <h2>Laptops: Macbook Air and HP Laptop</h2>
+                <section>
+
+                    <a href="images/laptop/mac.jpg">
+                    <img src="images/laptop/mac_thumb.jpg" alt="Macbook Air" width="320" height="198">
+                    </a>
+    
+                    <h3>Macbook Air</h3>
+                    <p>
+                        <b>Price: $599.99</b>
+                    </p>
+    
+                    <details open>
+                        <summary>Product Details</summary>
+                        <ul>
+                            <li>Processor: 8-core CPU with 4 perform­ance cores and 4 efficiency cores</li>
+                            <li>Memory: 8GB, up to 16GB</li>
+                            <li>Storage: 256GB SSD, up 2TB</li>
+                            <li>Charger: USB-C Charge Cable (2 m)</li>
+                        </ul>
+    
+                    </details>
+                </section>
+
+                <section>
+
+                    <a href="images/laptop/hp.jpg">
+                    <img src="images/laptop/hp_thumb.jpg" alt="HP Laptop" width="320" height="320">
+                    </a>
+    
+                    <h3>HP Laptop</h3>
+                    <p>
+                        <b>Price: $499.99</b>
+                    </p>
+    
+                    <details open>
+                        <summary>Product Details</summary>
+                        <ul>
+                            <li>Processor: Intel Core i5-1135G7 (4 Cores)</li>
+                            <li>Memory: 8GB DDR4</li>
+                            <li>Storage: 256 GB SSD</li>
+                            <li>Dimensions: 14.11 x 9.53 x 0.78 in</li>
+                        </ul>
+    
+                    </details>
+                </section>
+            </main>
+
+
+            <footer>
+                &copy; 2021 Johnny's Tech Shop | <a href="terms.html">Terms of Service</a> | <a href="policy.html">Privacy Policy</a> | <span id="myDate"></span>
+            </footer>
+
+            <script>
+            
+                var today = new Date();
+        
+                var date = (today.getMonth()+1)+ "-" +today.getDate()+ "-" +today.getFullYear();
+    
+                var time = today.getHours() + ":" + today.getMinutes();
+                    
+                var dateTime = date+ " " +time;
+        
+                document.getElementById("myDate").innerHTML = dateTime;
+    
+            </script>
+
+        </div>
+    </body>
+</html>

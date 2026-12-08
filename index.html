@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en-us">
+    <head>
+        <title>Johnny's Tech Shop</title>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="This is the main home page for Johnny's Tech Shop.">
+        <meta name="keywords" content="tech, shop, Johnny, consoles, computers">
+        <meta name="author" content="John Breden">
+        <meta name="copyright" content="John Breden">
+        <meta name="robots" content="follow">
+        <link href="CSS/store.css" rel="stylesheet">
+        <link rel="icon" href="images/JT.png" type="image/png" sizes="16x16">
+        <script src="https://kit.fontawesome.com/2f3ab47dd2.js" crossorigin="anonymous"></script>
+    </head>
+    <body>
+        
+        <div id="wrap">
+            <header>
+                <h1 id="transition">Johnny's Tech Shop</h1>
+            </header>
+            <nav>
+                <ul id="breadcrumb">
+                    <li>Home</li>
+                    <li><i class="fas fa-gamepad"></i><a href="games.html">Gaming Consoles</a></li>
+                    <li><i class="fas fa-desktop"></i><a href="desktop.html">Desktop Computers</a></li>
+                    <li><i class="fas fa-laptop"></i><a href="laptop.html">Laptops</a></li>
+                    <li><i class="fas fa-keyboard"></i><a href="accessory.html">Accessories</a></li>
+                    <li><a href="feedback.html">Feedback</a></li>
+                </ul>
+            </nav>
+            
+            <div id="homehero"></div>
+
+            <main>
+                <h2>Welcome to Johnny's Tech Shop!!!</h2>
+                <p>We have a wide assortment of products for you to purchase. These include some of the most recent consoles on the market, the latest desktop computers, laptops of all sizes, and accessories to go with them.</p>
+                <p>All products are set at the best prices! Each product is in brand new condition and warranties for the products are good for 2 years. </p>
+            </main>
+
+
+            <footer>
+                &copy; 2021 Johnny's Tech Shop | <a href="terms.html">Terms of Service</a> | <a href="policy.html">Privacy Policy</a> | <span id="myDate"></span>
+            </footer>
+
+            <script>
+            
+                var today = new Date();
+    
+                var date = (today.getMonth()+1)+ "-" +today.getDate()+ "-" +today.getFullYear();
+    
+                var time = today.getHours() + ":" + today.getMinutes();
+                
+                var dateTime = date+ " " +time;
+    
+                document.getElementById("myDate").innerHTML = dateTime;
+            
+            </script>
+
+        </div>
+    </body>
+</html>

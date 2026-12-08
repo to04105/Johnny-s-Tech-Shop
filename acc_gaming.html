@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en-us">
+    <head>
+        <title>Johnny's Tech Shop - Gaming Accessories</title>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="This is the page where we sell our gaming accessories.">
+        <meta name="keywords" content="gaming, controller, headphones, batteries, quality">
+        <meta name="author" content="John Breden">
+        <meta name="copyright" content="John Breden">
+        <meta name="robots" content="follow">
+        <link href="CSS/store.css" rel="stylesheet">
+        <link rel="icon" href="images/JT.png" type="image/png" sizes="16x16">
+        <script src="https://kit.fontawesome.com/2f3ab47dd2.js" crossorigin="anonymous"></script>
+    </head>
+    <body>
+        
+        <div id="wrap">
+            <header>
+                <h1>Gaming Accessories</h1>
+            </header>
+            <nav>
+                <ul id="breadcrumb">
+                    <li><a href="index.html">Home</a></li>
+                    <li><i class="fas fa-gamepad"></i><a href="games.html">Gaming Consoles</a></li>
+                    <li><i class="fas fa-desktop"></i><a href="desktop.html">Desktop Computers</a></li>
+                    <li><i class="fas fa-laptop"></i><a href="laptop.html">Laptops</a></li>
+                    <li><i class="fas fa-keyboard"></i>Accessories</li>
+                    <li><a href="feedback.html">Feedback</a></li>
+                </ul>
+            </nav>
+
+            <main>
+                <h2>Gaming Accessories: Controller and Headphones</h2>
+                <p><a href="accessory.html">Click to go back to main Accessories page.</a></p>
+
+                <section>
+
+                    <a href="images/accessory/controller.jpg">
+                    <img src="images/accessory/controller_thumb.jpg" alt="Xbox One Controller" width="320" height="213">
+                    </a>
+    
+                    <h3>Xbox One Controller</h3>
+                    <p>
+                        <b>Price: $59.99</b>
+                    </p>
+    
+                    <details open>
+                        <summary>Product Details</summary>
+                        <ul>
+                            <li>Wireless</li>
+                            <li>Comes with rechargeable battery pack</li>
+                            <li>Lasts for 6+ hours on full charge</li>
+                        </ul>
+    
+                    </details>
+                </section>
+
+                <section>
+
+                    <a href="images/accessory/headphone.jpg">
+                    <img src="images/accessory/headphone_thumb.jpg" alt="Headphones" width="320" height="214">
+                    </a>
+    
+                    <h3>Headphones</h3>
+                    <p>
+                        <b>Price: $29.99</b>
+                    </p>
+    
+                    <details open>
+                        <summary>Product Details</summary>
+                        <ul>
+                            <li>Great stereo quality audio</li>
+                            <li>3.5 mm audio jack</li>
+                            <li>Comfort pads for long time use</li>
+                        </ul>
+    
+                    </details>
+                </section>
+            </main>
+
+
+            <footer>
+                &copy; 2021 Johnny's Tech Shop | <a href="terms.html">Terms of Service</a> | <a href="policy.html">Privacy Policy</a> | <span id="myDate"></span>
+            </footer>
+
+            <script>
+            
+                var today = new Date();
+    
+                var date = (today.getMonth()+1)+ "-" +today.getDate()+ "-" +today.getFullYear();
+    
+                var time = today.getHours() + ":" + today.getMinutes();
+                
+                var dateTime = date+ " " +time;
+    
+                document.getElementById("myDate").innerHTML = dateTime;
+            
+            </script>
+
+        </div>
+    </body>
+</html>

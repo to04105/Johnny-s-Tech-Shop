@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en-us">
+    <head>
+        <title>Johnny's Tech Shop - Desktops</title>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="This is the page where we sell our desktop computers.">
+        <meta name="keywords" content="desktop, computer, Mac, custom, gaming PC">
+        <meta name="author" content="John Breden">
+        <meta name="copyright" content="John Breden">
+        <meta name="robots" content="follow">
+        <link href="CSS/store.css" rel="stylesheet">
+        <link rel="icon" href="images/JT.png" type="image/png" sizes="16x16">
+        <script src="https://kit.fontawesome.com/2f3ab47dd2.js" crossorigin="anonymous"></script>
+    </head>
+    <body>
+        
+        <div id="wrap">
+            <header>
+                <h1>Desktops</h1>
+            </header>
+            <nav>
+                <ul id="breadcrumb">
+                    <li><a href="index.html">Home</a></li>
+                    <li><i class="fas fa-gamepad"></i><a href="games.html">Gaming Consoles</a></li>
+                    <li><i class="fas fa-desktop"></i>Desktop Computers</li>
+                    <li><i class="fas fa-laptop"></i><a href="laptop.html">Laptops</a></li>
+                    <li><i class="fas fa-keyboard"></i><a href="accessory.html">Accessories</a></li>
+                    <li><a href="feedback.html">Feedback</a></li>
+                </ul>
+            </nav>
+
+            <main>
+                <h2>Desktop Computers: Mac Desktop and Custom Gaming PC</h2>
+                <section>
+
+                    <a href="images/desktop/apple.jpg">
+                    <img src="images/desktop/apple_thumb.jpg" alt="Mac Desktop Computer" width="320" height="213">
+                    </a>
+    
+                    <h3>Mac Desktop Computer</h3>
+                    <p>
+                        <b>Price: $699.99</b>
+                    </p>
+    
+                    <details open>
+                        <summary>Product Details</summary>
+                        <ul>
+                            <li>Processor: 8 Core 3.5 GHz Intel Xeon W</li>
+                            <li>Memory: 8GB DDR4</li>
+                            <li>Storage: up to 8 TB</li>
+                            <li>USB: Type-C (x2)</li>
+                        </ul>
+    
+                    </details>
+                </section>
+
+                <section>
+
+                    <a href="images/desktop/gaming.png">
+                    <img src="images/desktop/gaming_thumb.png" alt="Gaming PC" width="299" height="321">
+                    </a>
+    
+                    <h3>Gaming PC - Custom</h3>
+                    <p>
+                        <b>Price: $599.99</b>
+                    </p>
+    
+                    <details open>
+                        <summary>Product Details</summary>
+                        <ul>
+                            <li>*Since this is custom made, the customer picks out the parts for it.*</li>
+                        </ul>
+    
+                    </details>
+                </section>
+            </main>
+
+
+            <footer>
+                &copy; 2021 Johnny's Tech Shop | <a href="terms.html">Terms of Service</a> | <a href="policy.html">Privacy Policy</a> | <span id="myDate"></span>
+            </footer>
+
+            <script>
+            
+                var today = new Date();
+        
+                var date = (today.getMonth()+1)+ "-" +today.getDate()+ "-" +today.getFullYear();
+    
+                var time = today.getHours() + ":" + today.getMinutes();
+                    
+                var dateTime = date+ " " +time;
+        
+                document.getElementById("myDate").innerHTML = dateTime;
+    
+            </script>
+
+        </div>
+    </body>
+</html>

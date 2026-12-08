@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en-us">
+    <head>
+        <title>Johnny's Tech Shop - Gaming Consoles</title>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="This is the page where our gaming consoles are sold.">
+        <meta name="keywords" content="gaming, console, xbox, playstation, Nintendo">
+        <meta name="author" content="John Breden">
+        <meta name="copyright" content="John Breden">
+        <meta name="robots" content="follow">
+        <link href="CSS/store.css" rel="stylesheet">
+        <link rel="icon" href="images/JT.png" type="image/png" sizes="16x16">
+        <script src="https://kit.fontawesome.com/2f3ab47dd2.js" crossorigin="anonymous"></script>
+    </head>
+    <body>
+        
+        <div id="wrap">
+            <header>
+                <h1>Gaming Consoles</h1>
+            </header>
+            <nav>
+                <ul id="breadcrumb">
+                    <li><a href="index.html">Home</a></li>
+                    <li><i class="fas fa-gamepad"></i>Gaming Consoles</li>
+                    <li><i class="fas fa-desktop"></i><a href="desktop.html">Desktop Computers</a></li>
+                    <li><i class="fas fa-laptop"></i><a href="laptop.html">Laptops</a></li>
+                    <li><i class="fas fa-keyboard"></i><a href="accessory.html">Accessories</a></li>
+                    <li><a href="feedback.html">Feedback</a></li>
+                </ul>
+            </nav>
+
+            <main>
+                <h2>Gaming Consoles: Xbox, Playstation, and Nintendo</h2>
+                <section>
+
+                    <a href="images/games/xboxone.jpg">
+                    <img src="images/games/xboxone_thumb.jpg" alt="Xbox One" width="320" height="161">
+                    </a>
+    
+                    <h3>Xbox One</h3>
+                    <p>
+                        <b>Price: $299.99</b>
+                    </p>
+    
+                    <details open>
+                        <summary>Product Details</summary>
+                        <ul>
+                            <li>Processor: 8 Core AMD custom CPU Frequency: 1.75 GHz</li>
+                            <li>Memory: 8GB DDR3</li>
+                            <li>Storage: 500 GB</li>
+                            <li>Dimensions: 13.1 x 3.1 x 10.8 in</li>
+                        </ul>
+    
+                    </details>
+                </section>
+
+                <section>
+
+                    <a href="images/games/ps4.jpg">
+                    <img src="images/games/ps4_thumb.jpg" alt="Playstation 4" width="320" height="213">
+                    </a>
+    
+                    <h3>Playstation 4</h3>
+                    <p>
+                        <b>Price: $299.99</b>
+                    </p>
+    
+                    <details open>
+                        <summary>Product Details</summary>
+                        <ul>
+                            <li>Processor: x86-64 AMD 8 cores CPU</li>
+                            <li>Memory: GDDR5 8GB</li>
+                            <li>Storage: 500GB, 1TB</li>
+                            <li>Dimensions: 10.4 x 1.5 x 11.3 in</li>
+                        </ul>
+    
+                    </details>
+                </section>
+
+                <section>
+
+                    <a href="images/games/switch.jpg">
+                    <img src="images/games/switch_thumb.jpg" alt="Nintendo Switch" width="320" height="213">
+                    </a>
+    
+                    <h3>Nintendo Switch</h3>
+                    <p>
+                        <b>Price: $299.99</b>
+                    </p>
+    
+                    <details open>
+                        <summary>Product Details</summary>
+                        <ul>
+                            <li>Processor: NVIDIA Custom Tegra processor</li>
+                            <li>Battery Life: About 2.5 to 6.5 hours </li>
+                            <li>Storage: 32 GB</li>
+                            <li>Dimensions: 9.4 x 4 x 0.55 in</li>
+                        </ul>
+    
+                    </details>
+                </section>
+            </main>
+
+
+            <footer>
+                &copy; 2021 Johnny's Tech Shop | <a href="terms.html">Terms of Service</a> | <a href="policy.html">Privacy Policy</a> | <span id="myDate"></span>
+            </footer>
+
+            <script>
+            
+            var today = new Date();
+    
+            var date = (today.getMonth()+1)+ "-" +today.getDate()+ "-" +today.getFullYear();
+
+            var time = today.getHours() + ":" + today.getMinutes();
+                
+            var dateTime = date+ " " +time;
+    
+            document.getElementById("myDate").innerHTML = dateTime;
+
+            </script>
+
+        </div>
+    </body>
+</html>

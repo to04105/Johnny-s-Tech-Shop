@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en-us">
+    <head>
+        <title>Johnny's Tech Shop - Feedback</title>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="This is the page where customers can leave their feedback on our services.">
+        <meta name="keywords" content="feedback, form, validate, comment, input">
+        <meta name="author" content="John Breden">
+        <meta name="copyright" content="John Breden">
+        <meta name="robots" content="follow">
+        <link href="CSS/store.css" rel="stylesheet">
+        <link rel="icon" href="images/JT.png" type="image/png" sizes="16x16">
+        <script src="https://kit.fontawesome.com/2f3ab47dd2.js" crossorigin="anonymous"></script>
+        <script>
+            function validateForm() {
+            if (document.forms[0].myEmail.value == "") {
+                alert("Please enter an e-mail address.");
+                return false;
+            }
+            return true;
+            }
+        </script>
+    </head>
+    <body>
+        
+        <div id="wrap">
+            <header>
+                <h1>Feedback</h1>
+            </header>
+            <nav>
+                <ul id="breadcrumb">
+                    <li><a href="index.html">Home</a></li>
+                    <li><i class="fas fa-gamepad"></i><a href="games.html">Gaming Consoles</a></li>
+                    <li><i class="fas fa-desktop"></i><a href="desktop.html">Desktop Computers</a></li>
+                    <li><i class="fas fa-laptop"></i><a href="laptop.html">Laptops</a></li>
+                    <li><i class="fas fa-keyboard"></i><a href="accessory.html">Accessories</a></li>
+                    <li>Feedback</li>
+                </ul>
+            </nav>
+
+            <main>
+                <h2>Please let us know how we did!</h2>
+                <p>Let us know if you have any comments about our services and if you have any suggestions for new products!</p>
+
+                <form method="post" onsubmit="return validateForm();" action="mailto:john.breden@yahoo.com" enctype="text/plain">
+                    <label for="fName">First Name: <input type="text" name="fName" id="fName" required="required"></label><br><br>
+                    <label for="lName">Last Name: <input type="text" name="lName" id="Lname" required="required"></label><br><br>
+                    <label for="myEmail">Email: <input type="email" name="myEmail" id="myEmail" required="required"></label><br><br>
+                    <label for="myReturn">Comments:</label><br>
+                    <textarea name="myReturn" rows="5" cols="50"></textarea><br><br>
+                    <label for="myOption">What product would like to suggest?
+                    <input type="radio" name="myOption" value="Gaming Console" checked> Gaming Console
+                    <input type="radio" name="myOption" value="Desktop Computer"> Desktop Computer
+                    <input type="radio" name="myOption" value="Laptops"> Laptops
+                    <input type="radio" name="myOption" value="Accessories"> Accessories
+                    </label><br><br>
+                    <label for="mySubscribe">Would you like to receive a 20% off coupon by subscribing to our weekly newsletter?</label><br>
+                    <input type="checkbox" name="mySubscribe" value="Yes, I would like to subscribe!"> Yes I would like to subscribe!<br><br>
+                    <input type="submit" value="Submit"> <input type="reset">
+                </form>
+            </main>
+
+            <footer>
+                &copy; 2021 Johnny's Tech Shop | <a href="terms.html">Terms of Service</a> | <a href="policy.html">Privacy Policy</a> | <span id="myDate"></span>
+            </footer>
+
+            <script>
+            
+                var today = new Date();
+    
+                var date = (today.getMonth()+1)+ "-" +today.getDate()+ "-" +today.getFullYear();
+    
+                var time = today.getHours() + ":" + today.getMinutes();
+                
+                var dateTime = date+ " " +time;
+    
+                document.getElementById("myDate").innerHTML = dateTime;
+            
+            </script>
+
+        </div>
+    </body>
+</html>

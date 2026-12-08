@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en-us">
+    <head>
+        <title>Johnny's Tech Shop - Computer Accessories</title>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="This is where we sell accessories for computers.">
+        <meta name="keywords" content="accessory, computer, keyboard, mouse, wireless">
+        <meta name="author" content="John Breden">
+        <meta name="copyright" content="John Breden">
+        <meta name="robots" content="follow">
+        <link href="CSS/store.css" rel="stylesheet">
+        <link rel="icon" href="images/JT.png" type="image/png" sizes="16x16">
+        <script src="https://kit.fontawesome.com/2f3ab47dd2.js" crossorigin="anonymous"></script>
+    </head>
+    <body>
+        
+        <div id="wrap">
+            <header>
+                <h1>Computer Accessories</h1>
+            </header>
+            <nav>
+                <ul id="breadcrumb">
+                    <li><a href="index.html">Home</a></li>
+                    <li><i class="fas fa-gamepad"></i><a href="games.html">Gaming Consoles</a></li>
+                    <li><i class="fas fa-desktop"></i><a href="desktop.html">Desktop Computers</a></li>
+                    <li><i class="fas fa-laptop"></i><a href="laptop.html">Laptops</a></li>
+                    <li><i class="fas fa-keyboard"></i>Accessories</li>
+                    <li><a href="feedback.html">Feedback</a></li>
+                </ul>
+            </nav>
+
+            <main>
+                <h2>Computer Accessories: Keyboard and Mouse</h2>
+                <p><a href="accessory.html">Click to go back to main Accessories page.</a></p>
+
+                <section>
+
+                    <a href="images/accessory/keyboard.jpg">
+                    <img src="images/accessory/keyboard_thumb.jpg" alt="Computer Keyboard" width="320" height="213">
+                    </a>
+    
+                    <h3>Computer Keyboard</h3>
+                    <p>
+                        <b>Price: $19.99</b>
+                    </p>
+    
+                    <details open>
+                        <summary>Product Details</summary>
+                        <ul>
+                            <li>Works for PC and Mac (with adapter)</li>
+                        </ul>
+    
+                    </details>
+                </section>
+
+                <section>
+
+                    <a href="images/accessory/wirelessmouse.jpg">
+                    <img src="images/accessory/wirelessmouse_thumb.jpg" alt="Wireless Computer Mouse" width="320" height="213">
+                    </a>
+    
+                    <h3>Wireless Computer Mouse</h3>
+                    <p>
+                        <b>Price: $24.99</b>
+                    </p>
+    
+                    <details open>
+                        <summary>Product Details</summary>
+                        <ul>
+                            <li>Works for all computers</li>
+                            <li>Comes with wireless usb adapter</li>
+                            <li>Requires two double A batteries</li>
+                        </ul>
+    
+                    </details>
+                </section>
+            </main>
+
+
+            <footer>
+                &copy; 2021 Johnny's Tech Shop | <a href="terms.html">Terms of Service</a> | <a href="policy.html">Privacy Policy</a> | <span id="myDate"></span>
+            </footer>
+
+            <script>
+            
+                var today = new Date();
+    
+                var date = (today.getMonth()+1)+ "-" +today.getDate()+ "-" +today.getFullYear();
+    
+                var time = today.getHours() + ":" + today.getMinutes();
+                
+                var dateTime = date+ " " +time;
+    
+                document.getElementById("myDate").innerHTML = dateTime;
+            
+            </script>
+
+        </div>
+    </body>
+</html>
